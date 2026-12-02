@@ -171,6 +171,8 @@ def load_ml_artifacts():
 
 
 raw_df = load_raw_dataset()
+if not list_bronze_files():
+    ingest_to_bronze(raw_df)
 generator = RetentionOfferGenerator()
 
 # Sidebar: Pipeline Architecture & Contribution Overview
