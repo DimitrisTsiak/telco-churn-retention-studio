@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+plots/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Databases
+*.db
+*.sqlite3
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated lakehouse data (rebuilt by the app / pipeline)
+data/bronze/
+data/silver/
+data/gold/
+data/lineage_manifest.jsonl
+
+# models folder
+*.joblib
+
+models/train_dataset_transformed.csv
+models/test_dataset_transformed.csv
+models/test_dataset_with_predictions.csv
+models/test_dataset_with_predictions.csv
